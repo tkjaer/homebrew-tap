@@ -1,8 +1,8 @@
 class Etr < Formula
   desc "ECMP traceroute tool with path detection and visualization support"
   homepage "https://github.com/tkjaer/etr"
-  url "https://github.com/tkjaer/etr/archive/refs/tags/v1.4.0.tar.gz"
-  sha256 "9ba6264531dffa96902430fb925218eef2acc806b7e8aaedcc93e27117474c43"
+  url "https://github.com/tkjaer/etr/archive/refs/tags/v1.4.1.tar.gz"
+  sha256 "9ad8257feaddb503ff6f13758d635aa1ef0d4ff69cf000ca93ad9372bc480aa1"
   license "MIT"
 
   bottle do
