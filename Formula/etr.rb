@@ -6,9 +6,9 @@ class Etr < Formula
   license "MIT"
 
   bottle do
-    root_url "https://github.com/tkjaer/homebrew-tap/releases/download/v1.4.0"
-    rebuild 4
-    sha256 cellar: :any_skip_relocation, arm64_tahoe: "5c833befec1764ac0b3f00cff300865147e620fdeab8f1c85e4dab9f57b473b6"
+    root_url "https://github.com/tkjaer/homebrew-tap/releases/download/v1.4.1"
+    rebuild 5
+    sha256 cellar: :any_skip_relocation, arm64_tahoe: "555f619a7545b0844102c5e5c8f1f965fe9af0439d647fd524c07713c459b0f5"
   end
 
   depends_on "go" => :build
